@@ -1,0 +1,214 @@
+<!doctype html>
+<html>
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>My Portfolio</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+
+<body class="min-h-screen flex flex-col">
+  <nav class="bg-gradient-to-t from-[#8DA750] to-[#E4EB9C] p-4">
+    <div class="container mx-auto flex justify-between items-center">
+      <div class="text-white font-bold text-xl">
+        WELCOME!
+      </div>
+      <ul class="flex space-x-6 text-white" id="navLinks">
+        <li><a href="#" onclick="showSection('home')" class="nav-link active hover:text-gray-300">Home</a></li>
+        <li><a href="#" onclick="showSection('about')" class="nav-link hover:text-gray-300">About</a></li>
+        <li><a href="#" onclick="showSection('skills')" class="nav-link hover:text-gray-300">Skills</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <main class="flex-grow bg-[#CCDF92]">
+    <div class="container mx-auto p-8">
+
+      <section id="home-section" class="section active">
+        <div class="flex items-center space-x-8 mb-8">
+   
+          <img src="Me.jpg" alt="Maea Canto" class="w-96 h-80 object-cover rounded-lg shadow-lg flex-shrink-0" />
+          
+        
+          <div class="flex-1 space-y-2">
+            <p class="text-4xl font-bold text-gray-800">Hi! I am</p>
+            <h1 class="text-5xl font-bold text-gray-800 mb-2">Maea Argeline</h1>
+            <p class="font-bold text-gray-800 text-xl text-justify">
+              An aspiring IT Professional eager to develop technical skills, gain hands-on experience, and contribute to
+              building secure and innovative digital solutions. Motivated to learn continuously and grow in the field of
+              information technology.
+            </p>
+          </div>
+        </div>
+
+   
+        <div class="max-w-4xl mt-12">
+          <h2 class="text-3xl font-bold mb-6 text-gray-800">Get in Touch</h2>
+          <p class="text-gray-700 leading-relaxed text-xl mb-4 text-justify">
+            I'm always excited to connect with fellow professionals, potential collaborators, or anyone interested in IT
+            discussions.
+            Whether you have a project idea, internship opportunity, or just want to chat about tech trends, feel free
+            to reach out.
+          </p>
+          <div class="bg-white/50 p-6 rounded-lg mb-6">
+            <div class="space-y-4 text-gray-700 text-lg">
+              <p><strong>Email:</strong> cazeacaz@gmail.com</p>
+              <p><strong>LinkedIn:</strong> <a href="#"
+                  class="text-blue-600 hover:underline">linkedin.com/in/maea-argeline-l-canto</a></p>
+              <p><strong>Phone:</strong> 09104429110</p>
+              <p><strong>Location:</strong> Bacolod City, Negros Occidental</p>
+            </div>
+          </div>
+          <p class="text-gray-700 leading-relaxed text-xl text-justify">
+            I look forward to hearing from you and exploring how we can work together!
+          </p>
+        </div>
+     
+      </section>
+      <section id="about-section" class="section hidden">
+        <div class="max-w-4xl">
+          <h1 class="text-4xl font-bold mb-6 text-gray-800">About Me</h1>
+          <p class="text-gray-700 leading-relaxed text-xl mb-4 text-justify">
+            I am Maea Argeline Canto, a 4th year student taking the course of Bachelor of Science in Information
+            Technology. I am focused on learning, gaining new experiences, and preparing for my
+            future career. I work hard to balance my studies with other activities, and I am always eager to improve
+            myself and develop new skills. Being in college helps me grow not only academically but also personally, as
+            I learn responsibility, independence, and discipline.
+          </p>
+          
+
+          <div class="mt-12 space-y-8">
+            <h2 class="text-3xl font-bold mb-6 text-gray-800">Educational Background</h2>
+            
+           
+            <div class="flex items-start space-x-6">
+           
+              <img 
+                src="STI.png" 
+                alt="STI West Negros University Logo"
+                class="w-40 h-40 object-contain rounded-lg shadow-md flex-shrink-0" 
+              />
+              
+             
+              <div class="flex-1">
+                <div class="bg-white/50 p-4 rounded-lg">
+                  <h3 class="text-2xl font-semibold text-gray-800 mb-2">Tertiary Education</h3>
+                  <ul class="space-y-2 text-gray-700 text-lg">
+                    <li class="font-bold">Bachelor of Science in Information Technology</li>
+                    <li class="text-sm text-gray-600">STI West Negros University, Bacolod City, Negros Occidental</li>
+                    <li class="text-sm text-gray-600">Expected Graduation: Year 2026</li>
+                  </ul>
+                </div>
+              </div>
+            </div>
+
+           
+            <div class="flex items-start space-x-6">
+             
+              <img 
+                src="NOHS.png" 
+                alt="Negros Occidental High School Logo"
+                class="w-40 h-40 object-contain rounded-lg shadow-md flex-shrink-0" 
+              />
+              
+           
+              <div class="flex-1">
+                <div class="space-y-4">
+              
+                  <div class="bg-white/50 p-4 rounded-lg">
+                    <h3 class="text-2xl font-semibold text-gray-800 mb-2">Secondary Education - Senior High</h3>
+                    <ul class="space-y-2 text-gray-700 text-lg">
+                      <li class="font-bold">Senior High School Diploma (HUMSS Strand)</li>
+                      <li class="text-sm text-gray-600">Negros Occidental High School, Bacolod City, Negros Occidental</li>
+                      <li class="text-sm text-gray-600">S.Y. 2020-2022</li>
+                    </ul>
+                  </div>
+
+          
+                  <div class="bg-white/50 p-4 rounded-lg">
+                    <h3 class="text-2xl font-semibold text-gray-800 mb-2">Secondary Education - Junior High</h3>
+                    <ul class="space-y-2 text-gray-700 text-lg">
+                      <li class="font-bold">Junior High School Diploma</li>
+                      <li class="text-sm text-gray-600">Negros Occidental High School, Bacolod City, Negros Occidental</li>
+                      <li class="text-sm text-gray-600">S.Y. 2016-2020</li>
+                    </ul>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      
+      <section id="skills-section" class="section hidden">
+        <div class="max-w-4xl">
+          <h1 class="text-4xl font-bold mb-6 text-gray-800">Skills</h1>
+          <p class="text-gray-700 leading-relaxed text-xl mb-4 text-justify">
+          Here are the skills I have developed and continue to improve as an aspiring IT professional.
+          </p>
+          <ul class="list-disc pl-6 space-y-2 text-gray-700 text-lg mb-4">
+            <li><strong>MS Word and Excel:</strong> Proficient in creating documents, spreadsheets, and reports for academic and professional use.</li>
+            <li><strong>Figma:</strong> Skilled in designing user interfaces and simple prototypes for web and mobile projects.</li>
+            <li><strong>Tailwind CSS:</strong> Able to build clean and responsive web layouts using utility-first CSS.</li>
+            <li><strong>Digital Illustration:</strong> Experience in creating digital art and graphics for personal and project use.
+            </li>
+             <li><strong>Virtual Assistance:</strong> Capable of handling administrative tasks, scheduling, and online support.</li>
+              <li><strong>Writing:</strong>Strong ability to write clear, concise, and engaging content.</li>
+               <li><strong>Social Media Marketing:</strong> Knowledgeable in promoting content and engaging audiences online.</li>
+                <li><strong>Social Media Management:</strong> Managing posts, updates, and interactions to maintain active online presence.</li>
+          </ul>
+          <p class="text-gray-700 leading-relaxed text-xl text-justify">
+            I am open to freelance opportunities or internships where I can apply these skills and grow further.
+            Let's collaborate to bring your ideas to life!
+          </p>
+        </div>
+      </section>
+    </div>
+  </main>
+
+  <script>
+    function showSection(sectionName) {
+     
+      const sections = document.querySelectorAll('.section');
+      sections.forEach(section => {
+        section.classList.add('hidden');
+        section.classList.remove('active');
+      });
+
+      
+      const navLinks = document.querySelectorAll('.nav-link');
+      navLinks.forEach(link => link.classList.remove('active'));
+
+      const selectedSection = document.getElementById(sectionName + '-section');
+      if (selectedSection) {
+        selectedSection.classList.remove('hidden');
+        selectedSection.classList.add('active');
+      }
+
+      
+      event.target.classList.add('active');
+
+     
+      document.querySelector('main').scrollIntoView({ behavior: 'smooth' });
+    }
+
+ 
+    const style = document.createElement('style');
+    style.textContent = `
+      .nav-link.active { 
+        text-decoration: underline; 
+        font-weight: bold; 
+        color: #E4EB9C !important; 
+      }
+      .section.hidden { 
+        display: none; 
+      }
+      .section.active { 
+        display: block; 
+      }
+    `;
+    document.head.appendChild(style);
+  </script>
+</body>
+</html>
